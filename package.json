@@ -1,0 +1,23 @@
+{
+  "name": "nobar-api-hono-cf",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.6",
+    "@neondatabase/serverless": "^1.0.2",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.3.1",
+    "hono": "^4.12.3",
+    "jsonwebtoken": "^9.0.3",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/web-push": "^3.6.4",
+    "wrangler": "^4.4.0"
+  }
+}
